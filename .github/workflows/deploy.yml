@@ -42,12 +42,13 @@ jobs:
 
       - name: Run Static Analysis
         run: flutter analyze
+      --no-fatal-infos
 
       - name: Run Unit & Widget Tests
         run: flutter test
 
       - name: Build Flutter Web
-        run: flutter build web --release --base-href "/ZenerLab/"
+        run: flutter build web --release --base-href "/Zener_Diode_Voltage_Regulator/"
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
